@@ -1,0 +1,2 @@
+# Stock-market-predictor-using-Machine-Learning-Algorithms
+**Stock Market Predictor using Machine Learning Algorithms**  This project predicts stock price movement (**UP or DOWN**) using machine learning models such as Logistic Regression, Decision Tree, Random Forest, KNN, and SVM. Historical stock data is processed and different models are trained and evaluated to compare their prediction performance.
